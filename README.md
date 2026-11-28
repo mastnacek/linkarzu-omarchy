@@ -67,3 +67,27 @@ git clone https://github.com/mastnacek/linkarzu-omarchy \
   ~/.config/omarchy/themes/linkarzu-omarchy
 omarchy theme set linkarzu-omarchy
 ```
+
+## Fish Shell (optional)
+
+Omarchy themes the terminal emulator, but doesn't configure fish by default.
+To get a themed prompt and syntax highlighting that follows the active theme:
+
+1. **Enable Starship + Zoxide** (themed prompt):
+   ```bash
+   cp ~/.config/omarchy/themes/linkarzu-omarchy/fish/config.fish.example ~/.config/fish/config.fish
+   ```
+
+2. **Mirror theme colors into fish highlighting**:
+   ```bash
+   cp ~/.config/omarchy/themes/linkarzu-omarchy/fish/conf.d/omarchy-theme.fish.example ~/.config/fish/conf.d/omarchy-theme.fish
+   ```
+
+3. Open a new fish shell (or run `exec fish`).
+
+The prompt uses Starship with palette color names (`green`, `red`, etc.) so it automatically matches whatever Omarchy theme is active. Syntax highlighting colors (commands, errors, comments, etc.) are pulled from `colors.toml` at shell start.
+
+**Optional: Starship config with palette colors**
+```bash
+cp ~/.config/omarchy/themes/linkarzu-omarchy/starship.toml.example ~/.config/starship.toml
+```

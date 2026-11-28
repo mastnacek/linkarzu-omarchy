@@ -1,0 +1,14 @@
+# Example fish config for Linkarzu Omarchy theme
+# Copy to ~/.config/fish/config.fish
+
+if status is-interactive
+    # Starship prompt (follows terminal palette = follows Omarchy theme)
+    if command -q starship
+        starship init fish --print-full-init | source
+    end
+
+    # Zoxide (smart cd)
+    if command -q zoxide
+        zoxide init fish | source
+    end
+end
