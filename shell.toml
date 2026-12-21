@@ -6,8 +6,12 @@ background-alpha = 0.94
 text             = "#ebfafa"
 active           = "#37f499"
 scale-with-font  = true
-size-horizontal  = 26
+size-horizontal  = 34
 size-vertical    = 28
+
+[font]
+# Větší lišta a prvky v ní jako v osaka-dusk (výchozí 12)
+base-size = 14
 
 [hyprland]
 active-border            = "#37f499"
