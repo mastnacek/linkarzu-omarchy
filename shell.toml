@@ -6,7 +6,7 @@ background-alpha = 0.94
 text             = "#ebfafa"
 active           = "#37f499"
 scale-with-font  = true
-size-horizontal  = 29
+size-horizontal  = 27
 size-vertical    = 28
 
 [font]
