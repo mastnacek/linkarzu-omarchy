@@ -1,34 +1,35 @@
+# ANSI paleta 1:1 podle linkarzu/dotfiles-latest kitty/active-theme.conf (barvy eza, fish, btop…)
 mode = "dark"
 
 accent = "#37f499"
 selection = "#314154"
-muted = "#7081d0"
+muted = "#e58f2a"
 
 background = "#0d1116"
 dark_background = "#0a0e13"
 darker_background = "#070b10"
 lighter_background = "#141b22"
 
-foreground = "#ebfafa"
+foreground = "#ffffff"
 dark_foreground = "#a5afc2"
 light_foreground = "#c8d6dd"
 bright_foreground = "#ffffff"
 
 red = "#f16c75"
-yellow = "#f1fc79"
-orange = "#efab4f"
+yellow = "#9ad900"
+orange = "#e58f2a"
 green = "#37f499"
 cyan = "#04d1f9"
-blue = "#5fa9f4"
-magenta = "#987afb"
+blue = "#987afb"
+magenta = "#fca6ff"
 brown = "#8f6330"
 
-bright_red = "#ff7c86"
-bright_yellow = "#f6ffb0"
-bright_green = "#69f8b3"
-bright_cyan = "#66e4fd"
-bright_blue = "#82b8ff"
-bright_magenta = "#b39dfc"
+bright_red = "#f16c75"
+bright_yellow = "#9ad900"
+bright_green = "#37f499"
+bright_cyan = "#04d1f9"
+bright_blue = "#987afb"
+bright_magenta = "#fca6ff"
 
 # Kitty (tools/gen-kitty z omarchy-osaka): barva kurzoru a průhlednost pozadí (0 = průhledné, 1 = plné)
 cursor_accent = "#ff3d7f"
