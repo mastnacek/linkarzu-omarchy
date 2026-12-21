@@ -36,7 +36,7 @@ size:
   minor: {foreground: "#c8d6dd"}
   number_byte: {foreground: "#c8d6dd"}
   number_kilo: {foreground: "#c8d6dd"}
-  number_mega: {foreground: "#c8d6dd", is_bold: true}
+  number_mega: {foreground: "#c8d6dd"}
   number_giga: {foreground: "#fca6ff", is_bold: true}
   number_huge: {foreground: "#f16c75", is_bold: true}
   unit_byte: {foreground: "#6b7889"}
@@ -78,7 +78,7 @@ file_type:
   music: {foreground: "#fca6ff"}
   lossless: {foreground: "#fca6ff", is_bold: true}
   crypto: {foreground: "#f16c75"}
-  document: {foreground: "#ebfafa"}
+  document: {foreground: "#37f499"}
   compressed: {foreground: "#e3d18a"}
   temp: {foreground: "#4b5563"}
   compiled: {foreground: "#4b5563"}
@@ -95,3 +95,22 @@ flags: {foreground: "#6b7889"}
 control_char: {foreground: "#f16c75"}
 broken_symlink: {foreground: "#f16c75"}
 broken_path_overlay: {is_underline: true}
+
+# Přípony, které eza do žádné skupiny neřadí (jinak bílé jako běžný soubor):
+# poznámky a texty = světle tyrkysová, data a konfigurace = pastelová žlutá.
+extensions:
+  md: {filename: {foreground: "#66e4fd"}}
+  markdown: {filename: {foreground: "#66e4fd"}}
+  txt: {filename: {foreground: "#66e4fd"}}
+  org: {filename: {foreground: "#66e4fd"}}
+  rst: {filename: {foreground: "#66e4fd"}}
+  json: {filename: {foreground: "#e3d18a"}}
+  jsonc: {filename: {foreground: "#e3d18a"}}
+  toml: {filename: {foreground: "#e3d18a"}}
+  yaml: {filename: {foreground: "#e3d18a"}}
+  yml: {filename: {foreground: "#e3d18a"}}
+  csv: {filename: {foreground: "#e3d18a"}}
+  tsv: {filename: {foreground: "#e3d18a"}}
+  xml: {filename: {foreground: "#e3d18a"}}
+  ini: {filename: {foreground: "#e3d18a"}}
+  conf: {filename: {foreground: "#e3d18a"}}
