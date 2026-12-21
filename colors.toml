@@ -29,3 +29,7 @@ bright_green = "#69f8b3"
 bright_cyan = "#66e4fd"
 bright_blue = "#82b8ff"
 bright_magenta = "#b39dfc"
+
+# Kitty (tools/gen-kitty z omarchy-osaka): barva kurzoru a průhlednost pozadí (0 = průhledné, 1 = plné)
+cursor_accent = "#ffffff"
+kitty_opacity = "0.55"
