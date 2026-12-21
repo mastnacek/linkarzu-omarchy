@@ -17,3 +17,8 @@ hl.config({
     },
   },
 })
+
+-- Matné sklo za terminálem. Rozmazání zapne ~/.config/hypr/osaka.lua (omarchy-osaka), který se
+-- načítá poslední (po přepínači Animations Off, který blur vypíná); bez příznaku ho pro kitty
+-- vypíná kvůli CPU. Stojí to CPU (na i5-2520M ~15–25 % Hyprlandu).
+osaka_kitty_frosted = true
