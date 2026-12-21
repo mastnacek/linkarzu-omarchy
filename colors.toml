@@ -32,4 +32,4 @@ bright_magenta = "#b39dfc"
 
 # Kitty (tools/gen-kitty z omarchy-osaka): barva kurzoru a průhlednost pozadí (0 = průhledné, 1 = plné)
 cursor_accent = "#ff3d7f"
-kitty_opacity = "0.55"
+kitty_opacity = "0.75"
