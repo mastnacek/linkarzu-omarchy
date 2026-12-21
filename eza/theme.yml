@@ -1,0 +1,97 @@
+# eza (ls) pro linkarzu-omarchy: důraz podle toho, co člověk čte.
+# 1. název (barva = druh souboru, barvy linkarzu), 2. velikost a datum (klidné, čitelné),
+# 3. oprávnění (tlumená, jen zápis a spuštění s nádechem barvy), 4. uživatel (skoro splývá; vždy jsi to ty).
+# Pozadí #0d1116. Omarchy kopíruje motiv do ~/.local/state/omarchy/current/theme/,
+# fish tam nastaví EZA_CONFIG_DIR.
+
+filekinds:
+  normal: {foreground: "#ebfafa"}
+  directory: {foreground: "#987afb", is_bold: true}
+  symlink: {foreground: "#04d1f9", is_italic: true}
+  pipe: {foreground: "#04d1f9"}
+  block_device: {foreground: "#04d1f9"}
+  char_device: {foreground: "#04d1f9"}
+  socket: {foreground: "#fca6ff"}
+  special: {foreground: "#fca6ff"}
+  executable: {foreground: "#37f499", is_bold: true}
+  mount_point: {foreground: "#987afb", is_underline: true}
+
+perms:
+  user_read: {foreground: "#6b7889"}
+  user_write: {foreground: "#b4707a"}
+  user_execute_file: {foreground: "#2fa874"}
+  user_execute_other: {foreground: "#2f8f66"}
+  group_read: {foreground: "#56616f"}
+  group_write: {foreground: "#9a626b"}
+  group_execute: {foreground: "#2f8f66"}
+  other_read: {foreground: "#56616f"}
+  other_write: {foreground: "#9a626b"}
+  other_execute: {foreground: "#2f8f66"}
+  special_user_file: {foreground: "#fca6ff"}
+  special_other: {foreground: "#fca6ff"}
+  attribute: {foreground: "#56616f"}
+
+size:
+  major: {foreground: "#c8d6dd"}
+  minor: {foreground: "#c8d6dd"}
+  number_byte: {foreground: "#c8d6dd"}
+  number_kilo: {foreground: "#c8d6dd"}
+  number_mega: {foreground: "#c8d6dd", is_bold: true}
+  number_giga: {foreground: "#fca6ff", is_bold: true}
+  number_huge: {foreground: "#f16c75", is_bold: true}
+  unit_byte: {foreground: "#6b7889"}
+  unit_kilo: {foreground: "#6b7889"}
+  unit_mega: {foreground: "#6b7889"}
+  unit_giga: {foreground: "#6b7889"}
+  unit_huge: {foreground: "#6b7889"}
+
+users:
+  user_you: {foreground: "#4b5563"}
+  user_root: {foreground: "#f16c75", is_bold: true}
+  user_other: {foreground: "#e3d18a"}
+  group_yours: {foreground: "#4b5563"}
+  group_other: {foreground: "#6b7889"}
+  group_root: {foreground: "#f16c75"}
+
+links:
+  normal: {foreground: "#04d1f9"}
+  multi_link_file: {foreground: "#fca6ff"}
+
+git:
+  new: {foreground: "#37f499"}
+  modified: {foreground: "#e3d18a"}
+  deleted: {foreground: "#f16c75"}
+  renamed: {foreground: "#04d1f9"}
+  typechange: {foreground: "#04d1f9"}
+  ignored: {foreground: "#4b5563"}
+  conflicted: {foreground: "#f16c75", is_bold: true}
+
+git_repo:
+  branch_main: {foreground: "#37f499"}
+  branch_other: {foreground: "#04d1f9"}
+  git_clean: {foreground: "#2fa874"}
+  git_dirty: {foreground: "#f16c75"}
+
+file_type:
+  image: {foreground: "#fca6ff"}
+  video: {foreground: "#fca6ff", is_italic: true}
+  music: {foreground: "#fca6ff"}
+  lossless: {foreground: "#fca6ff", is_bold: true}
+  crypto: {foreground: "#f16c75"}
+  document: {foreground: "#ebfafa"}
+  compressed: {foreground: "#e3d18a"}
+  temp: {foreground: "#4b5563"}
+  compiled: {foreground: "#4b5563"}
+  build: {foreground: "#c8d6dd"}
+  source: {foreground: "#66e4fd"}
+
+punctuation: {foreground: "#323c48"}
+date: {foreground: "#8a9bb8"}
+inode: {foreground: "#6b7889"}
+blocks: {foreground: "#6b7889"}
+header: {foreground: "#c8d6dd", is_underline: true}
+octal: {foreground: "#6b7889"}
+flags: {foreground: "#6b7889"}
+control_char: {foreground: "#f16c75"}
+broken_symlink: {foreground: "#f16c75"}
+broken_path_overlay: {is_underline: true}
